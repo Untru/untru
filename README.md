@@ -1,5 +1,9 @@
 # **Чегодаев Павел**  
 
+> [!IMPORTANT]
+> **ibcmd-rs переехал в [1c-neurofish/ibcmd-rs](https://github.com/1c-neurofish/ibcmd-rs).**
+> Разработка в личном репозитории `Untru/ibcmd-rs` завершена.
+> [Задачи](https://github.com/1c-neurofish/ibcmd-rs/issues), [pull requests](https://github.com/1c-neurofish/ibcmd-rs/pulls) и [релизы](https://github.com/1c-neurofish/ibcmd-rs/releases) теперь в организации **1c-neurofish**.
 
 ![stats graph](https://github-readme-stats.vercel.app/api?username=Untru&locale=en&hide_title=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&hide_border=true&show=prs_merged)
 ![languages graph](https://github-readme-stats.vercel.app/api/top-langs?username=Untru&locale=en&hide_title=false&layout=compact&langs_count=10&hide_border=true)
